@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35815199/README.md)
 # E-commerce Funnel: Where Does a Cosmetics Shop Lose Buyers Between Cart and Purchase?
 
 ## Business question
